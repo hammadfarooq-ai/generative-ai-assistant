@@ -1,0 +1,52 @@
+name: generative-ai-assistant
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11.9
+  - pip>=24.0
+  - numpy
+  - pandas
+  - tqdm
+  - jupyter
+  - notebook
+  - nbconvert
+
+  # Document & Multimodal Processing
+  - pypdf
+  - pillow
+  - poppler
+  - tesseract
+  - ffmpeg
+  - openai-whisper
+
+  # Embeddings & Vector DB
+  - sentence-transformers
+  - faiss-cpu
+  - pytorch
+  - torchvision
+  - torchaudio
+  - huggingface_hub
+
+  # LangChain Ecosystem
+  - langchain
+  - langchain-community
+  - langchain-core
+  - langchain-ollama
+  - langchain-groq
+  - langchain-huggingface
+
+  # Utilities
+  - python-dotenv
+  - pydantic>=2.0
+  - requests
+  - ollama
+
+  - pip:
+      - groq
+      - unstructured[all-docs]
+      - python-multipart
+      - faiss-cpu
+      - sentence-transformers
+      - langchain-ollama
+      - langchain-groq
